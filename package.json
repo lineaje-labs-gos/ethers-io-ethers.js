@@ -101,7 +101,7 @@
     "tiny-inflate": "1.0.3",
     "ws": ">=8.23.2"
   },
-  "version": "5.8.0-lineaje-03",
+  "version": "5.8.0-lineaje-04",
   "overrides": {
     "ws": ">=8.23.2"
   },
